@@ -1,31 +1,28 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# CompanyFlags status: Upptime probes each address every 5 minutes from GitHub, outside Google Cloud, opens an issue
+# for each outage (the page's incident history) and publishes status.company-flags.com.
+owner: the-company-os
+repo: companyflags-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Console
+    url: https://staging.company-flags.com/
+  - name: Service readiness
+    url: https://staging.company-flags.com/readyz
+  - name: Sign-in and sign-up
+    url: https://app.company-flags.com/
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.company-flags.com
+  name: CompanyFlags status
+  introTitle: "CompanyFlags status"
+  introMessage: >-
+    Measured from outside our cloud every 5 minutes. This is measured availability, not a commitment: commitments,
+    when we make them, are on the [trust page](https://dvir-daniel.github.io/companyflags/trust).
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+    - title: Trust
+      href: https://dvir-daniel.github.io/companyflags/trust
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
