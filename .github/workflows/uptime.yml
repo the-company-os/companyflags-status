@@ -24,6 +24,13 @@ on:
 concurrency:
   group: ${{ github.repository }}-${{ github.head_ref || github.ref_name }}-upptime
   cancel-in-progress: false
+# The organization keeps workflow tokens read-only by default: this workflow asks for what Upptime writes.
+permissions:
+  contents: write
+  issues: write
+  actions: write
+  pages: write
+  id-token: write
 jobs:
   release:
     name: Check status
