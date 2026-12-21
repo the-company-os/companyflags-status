@@ -22,12 +22,12 @@ status-website:
   introTitle: "CompanyFlags status"
   introMessage: >-
     Measured from outside our cloud every 5 minutes. This is measured availability, not a commitment: commitments,
-    when we make them, are on the [trust page](https://dvir-daniel.github.io/companyflags/trust).
+    when we make them, are on the [trust page](https://company-flags.com/trust).
   navbar:
     - title: Status
       href: /
     - title: Trust
-      href: https://dvir-daniel.github.io/companyflags/trust
+      href: https://company-flags.com/trust
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
