@@ -1,28 +1,28 @@
 [
   {
     "name": "Console",
-    "url": "https://staging.company-flags.com/",
-    "icon": "https://icons.duckduckgo.com/ip3/staging.company-flags.com.ico",
+    "url": "https://smoketest.company-flags.com/",
+    "icon": "https://icons.duckduckgo.com/ip3/smoketest.company-flags.com.ico",
     "slug": "console",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 300,
-    "timeDay": 415,
-    "timeWeek": 300,
-    "timeMonth": 300,
-    "timeYear": 300,
+    "status": "up",
+    "uptime": "95.98%",
+    "uptimeDay": "90.09%",
+    "uptimeWeek": "95.98%",
+    "uptimeMonth": "95.98%",
+    "uptimeYear": "95.98%",
+    "time": 314,
+    "timeDay": 400,
+    "timeWeek": 314,
+    "timeMonth": 314,
+    "timeYear": 314,
     "dailyMinutesDown": {
-      "2026-12-21": 0
+      "2026-12-21": 143
     }
   },
   {
     "name": "Service readiness",
-    "url": "https://staging.company-flags.com/readyz",
-    "icon": "https://icons.duckduckgo.com/ip3/staging.company-flags.com.ico",
+    "url": "https://smoketest.company-flags.com/readyz",
+    "icon": "https://icons.duckduckgo.com/ip3/smoketest.company-flags.com.ico",
     "slug": "service-readiness",
     "status": "up",
     "uptime": "100.00%",
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 128,
-    "timeDay": 142,
-    "timeWeek": 128,
-    "timeMonth": 128,
-    "timeYear": 128,
+    "time": 143,
+    "timeDay": 163,
+    "timeWeek": 143,
+    "timeMonth": 143,
+    "timeYear": 143,
     "dailyMinutesDown": {}
   },
   {
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1356,
-    "timeDay": 1317,
-    "timeWeek": 1356,
-    "timeMonth": 1356,
-    "timeYear": 1356,
+    "time": 1649,
+    "timeDay": 1818,
+    "timeWeek": 1649,
+    "timeMonth": 1649,
+    "timeYear": 1649,
     "dailyMinutesDown": {}
   }
 ]
