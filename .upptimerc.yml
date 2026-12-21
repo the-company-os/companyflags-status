@@ -10,9 +10,9 @@ skipHomepageUpdate: true
 
 sites:
   - name: Console
-    url: https://staging.company-flags.com/
+    url: https://smoketest.company-flags.com/
   - name: Service readiness
-    url: https://staging.company-flags.com/readyz
+    url: https://smoketest.company-flags.com/readyz
   - name: Sign-in and sign-up
     url: https://app.company-flags.com/
 
