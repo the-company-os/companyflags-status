@@ -1,4 +1,4 @@
-# CompanyFlags status: Upptime probes each address every 5 minutes from GitHub, outside Google Cloud, opens an issue
+# CompanyFlags status: Upptime probes each address every 5 minutes, opens an issue
 # for each outage (the page's incident history) and publishes status.company-flags.com.
 owner: the-company-os
 repo: companyflags-status
